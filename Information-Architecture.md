@@ -1,5 +1,6 @@
 # Entities
 
+- [[Project|Project]]
 - [[Activity|Activity]]
 - [[Task|Task]]
 - [[Session|Session]]
