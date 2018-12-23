@@ -1,7 +1,14 @@
 # Entities
 
-- [[Task|Task]]
 - [[Activity|Activity]]
-- [[Team|Team]]
+- [[Task|Task]]
+- [[Session|Session]]
 - [[User|User]]
-- [[Role|Role]]
+- [[Team|Team]]
+
+# Taxonomies
+
+- [[Session Type|Session Type]]
+- [[Task Type|Task Type]]
+- [[Activity Type|Activity Type]]
+- [[User Role|User Role]]
